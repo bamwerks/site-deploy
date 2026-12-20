@@ -1,5 +1,5 @@
 name: Recognition Suggestion
-description: Suggest a person, project, or tool to feature on the Bamwerks Recognition page
+description: Suggest a person, project, or tool to feature on the BamWerks Recognition page
 title: "[Recognition] "
 labels: ["recognition"]
 body:
@@ -29,7 +29,7 @@ body:
     attributes:
       label: Why should they be recognized?
       description: Brief explanation of their contribution or impact
-      placeholder: Describe how they've contributed to Bamwerks or the broader community
+      placeholder: Describe how they've contributed to BamWerks or the broader community
     validations:
       required: true
   - type: input
