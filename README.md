@@ -6,6 +6,14 @@ Source code lives in `bamwerks/site` (private). This repo is auto-populated by G
 
 **Do not edit this repo directly.**
 
+## Provenance
+
+Much of the content on bamwerks.info is drafted by AI agents working under the direction and review of Brandt Meyers, who designs, governs and maintains the system that produces it.
+
+## Contributing
+
+Contributions must be signed off under the Developer Certificate of Origin. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## License
 
 Copyright (c) 2026 Brandt Meyers.
