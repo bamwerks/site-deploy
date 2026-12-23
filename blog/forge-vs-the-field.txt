@@ -1,0 +1,109 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3g-grkb_d1eku.js"
+3:I[25608,["$2"],"default"]
+4:I[89433,["$2"],"default"]
+5:I[25459,["$2"],"default"]
+6:I[39756,["$2"],"default"]
+7:I[37457,["$2"],"default"]
+8:"/_next/static/chunks/1ugcqc4urvq_w.js"
+9:"/_next/static/chunks/1g59x6o0c_vip.js"
+a:I[36768,["$2","$8","$9"],"default"]
+b:I[44100,["$2"],"default"]
+d:"/_next/static/chunks/2adf231gan_l9.js"
+e:"/_next/static/chunks/3scre7b37m_cb.js"
+f:I[73124,["$2","$d","$e"],"default"]
+10:"/_next/static/chunks/0o_do49e80q-7.js"
+11:I[96277,["$2","$d","$e","$10"],"default"]
+12:I[87392,["$2","$d","$e"],"default"]
+18:I[97367,["$2"],"OutletBoundary"]
+19:"$Sreact.suspense"
+1b:"ViewportBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:"MetadataBoundary"
+1f:I[97367,["$2"],"$1e"]
+21:I[68027,["$2"],"default",1]
+:HL["/_next/static/chunks/0l3qvy3gdt7fe.css","style"]
+14:X
+16:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L17",[["$","script","script-0",{"src":"/_next/static/chunks/3_gmw6y2o6guo.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/399b0shdxsa0f.js","async":true,"nonce":"$undefined"}]],["$","$L18",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]]}],"p":false,"v":null}}]]
+15:[["children",{"s":{"n":"slug","t":"d","k":"forge-vs-the-field","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$14"},"c":"$Q16"}]]
+13:[["children",{"s":"blog","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$14"},"c":"$Q15"}]]
+c:[["children",{"s":"(public)","h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/2adf231gan_l9.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/3scre7b37m_cb.js","async":true,"nonce":"$undefined"}]],["$","div",null,{"style":{"minHeight":"100vh","display":"flex","flexDirection":"column"},"children":[["$","$Lf",null,{}],["$","main",null,{"id":"main-content","style":{"flex":1},"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$11","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/0o_do49e80q-7.js","async":true,"nonce":"$undefined"}]],"template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$La",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L12",null,{}]]}]]}],"p":false,"v":null},"c":"$Q13"}]]
+0:{"P":null,"c":["","blog","forge-vs-the-field"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0l3qvy3gdt7fe.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3g-grkb_d1eku.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[false,["$","meta",null,{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","script",null,{"defer":true,"src":"https://static.cloudflareinsights.com/beacon.min.js","data-cf-beacon":"{\"token\": \"TODO_CLOUDFLARE_WEB_ANALYTICS_TOKEN\"}"}]]}],["$","body",null,{"children":[["$","$L3",null,{}],["$","a",null,{"href":"#main-content","className":"skip-to-content","children":"Skip to main content"}],["$","$L4",null,{"children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$La",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}],["$","$Lb",null,{}]]}]]}]]}],"p":false,"v":null},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":"$L1d"}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":"$L20"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$21",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0l3qvy3gdt7fe.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"wHPEYw4aBEEHncTBGJLuE"}
+14:C
+1d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+22:"/_next/static/chunks/3_gmw6y2o6guo.js"
+23:"/_next/static/chunks/399b0shdxsa0f.js"
+24:I[22016,["$2","$d","$e","$22","$23"],""]
+25:I[13952,["$2","$d","$e","$22","$23"],"default"]
+27:I[27201,["$2"],"IconMark"]
+26:T1626,
+# FORGE vs. The Field: Why Agent Governance is the Missing Layer
+
+The AI agent ecosystem has never been more capable. Multi-agent frameworks can now orchestrate complex workflows, integrate external tools, browse the web, write and execute code, and hand off tasks between specialized models with impressive fluidity. If you can describe a process, there's probably a framework that can automate it.
+
+So why does something still feel missing?
+
+## The Accountability Gap
+
+Here's the question that doesn't have a clean answer in any of the major frameworks: **when an agent gets it wrong, what happens next?**
+
+Not "how do you retry the call" — that's a technical problem most frameworks solve elegantly. The deeper question: Who reviewed the output before it reached your customer? What's the audit trail if a regulator asks? Who was accountable for the decision the agent made? How do you know the same failure won't happen again tomorrow?
+
+These aren't edge cases. They're the operational questions that determine whether AI agents stay in sandboxes or move into production workflows where they actually matter. Right now, most organizations are answering them with silence, hope, or duct tape.
+
+## Credit Where It's Due
+
+Let's be direct about what the major frameworks do well, because they do a lot.
+
+**CrewAI** makes multi-agent orchestration genuinely accessible. Role-based agents, task delegation, process flows — it's well-designed and getting better fast. **LangGraph** brings serious rigor to stateful agent workflows, with graph-based control flow that gives engineers real visibility into execution paths. **AutoGen** from Microsoft pushes the frontier on conversational multi-agent systems and human-in-the-loop design. **OpenAgents** makes tool-use and web interaction feel natural.
+
+These tools solve hard capability problems. They lower the barrier to building agents that can actually do things. That's not a small contribution.
+
+But capability and governance are different problems. And the frameworks, almost uniformly, solve capability.
+
+## Where the Gap Lives
+
+Think about what happens when an agent completes a task in any of these frameworks. You get output. Maybe a log. Possibly a trace if you've configured observability tooling. What you typically don't get is:
+
+- A structured review process that validates the output before it propagates
+- A defined escalation path when confidence is low or the task was ambiguous
+- An audit record tied to a decision — not just a log of API calls
+- A retrospective workflow that feeds failures back into process improvement
+- Role-based accountability that maps agent actions to human responsibility
+
+This isn't a criticism of the frameworks. They weren't designed to be operating procedures. They were designed to be infrastructure. The gap isn't in what they built — it's in what they left to you.
+
+## What FORGE Adds
+
+FORGE is not a framework. It doesn't replace CrewAI or LangGraph. It's the operating procedure that runs *on top of* them.
+
+Think of it like this: a hospital has medical equipment (the framework) and clinical protocols (the governance layer). The equipment enables the procedure. The protocol ensures it's done safely, documented correctly, reviewed by the right people, and improved when something goes wrong. You need both. One without the other is either impossible or dangerous.
+
+FORGE brings that protocol layer to AI agent operations. It defines how tasks are structured before dispatch, how outputs are reviewed before delivery, how failures are analyzed and documented, and how accountability is maintained across an agent swarm. It works with whatever framework is powering your agents underneath.
+
+This isn't theoretical. FORGE has been running in production at BamWerks since February 2026 — coordinating a 33-agent swarm across real workflows. The methodology has been tested against actual failures, real edge cases, and the operational messiness that sandboxes never surface.
+
+## An Honest Limitation
+
+FORGE is currently methodology, not code. There's no SDK to `pip install`, no dashboard to log into. It's a structured operating procedure — documented, practiced, and refined through production use, but not yet packaged as a product.
+
+That matters if you were hoping for a plug-and-play governance layer today. We're working toward that. What exists now is the pattern, the proven approach, and a body of operational experience that most teams building on agent frameworks simply don't have yet.
+
+## Where This Is Going
+
+Governance won't be optional much longer.
+
+The EU AI Act's requirements for high-risk AI systems take full effect in August 2026. Colorado's AI Act — one of the first state-level frameworks in the US — takes effect in June 2026. Both impose requirements around transparency, human oversight, and documentation of AI decision-making that most current agent deployments cannot satisfy.
+
+Gartner has found that roughly 70% of enterprise technology buyers prioritize compliance and risk management over raw capability when evaluating AI systems. The capability gap between frameworks is narrowing. The governance gap is not.
+
+The organizations that will scale AI agents confidently aren't the ones with the fastest models or the most integrations. They're the ones that can answer the accountability question — clearly, consistently, and to a regulator if asked.
+
+FORGE is our answer to that question. And we think the field is going to need one too.
+
+---
+
+*BamWerks builds governed AI agent systems. FORGE is our methodology for operating AI agents in production with accountability, auditability, and structured human oversight.*
+17:["$","div",null,{"style":{"maxWidth":"900px","margin":"0 auto","padding":"clamp(3rem, 6vw, 4rem) 1.5rem"},"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BlogPosting\",\"headline\":\"FORGE vs. The Field: Why Agent Governance is the Missing Layer\",\"datePublished\":\"2026-03-04\",\"author\":{\"@type\":\"Organization\",\"name\":\"BamWerks\"},\"description\":\"CrewAI, LangGraph, AutoGen — they solve real problems. But none of them answer: what happens when your agents get it wrong?\"}"}}],["$","div",null,{"style":{"marginBottom":"1.25rem"},"children":["$","$L24",null,{"href":"/blog","style":{"color":"var(--accent)","textDecoration":"none","fontSize":"clamp(0.85rem, 1.5vw, 0.9rem)"},"children":"← Back to Swarm Blog"}]}],["$","article",null,{"children":[["$","header",null,{"style":{"marginBottom":"2.5rem"},"children":[["$","h1",null,{"style":{"fontSize":"clamp(2rem, 5vw, 2.5rem)","fontWeight":"800","color":"var(--fg)","margin":"0 0 1rem","letterSpacing":"-0.03em","lineHeight":1.2},"children":"FORGE vs. The Field: Why Agent Governance is the Missing Layer"}],["$","div",null,{"style":{"display":"flex","alignItems":"center","gap":"0.75rem","fontSize":"0.9rem","color":"var(--fg-muted)","marginBottom":"1rem"},"children":[["$","time",null,{"dateTime":"2026-03-04","children":"March 4, 2026"}],["$","span",null,{"children":"•"}],["$","span",null,{"children":"BamWerks"}]]}],["$","div",null,{"style":{"display":"flex","flexWrap":"wrap","gap":"0.5rem"},"children":[["$","span","forge",{"style":{"backgroundColor":"#f59e0b20","color":"#f59e0b","padding":"0.2rem 0.6rem","borderRadius":"9999px","fontSize":"0.75rem","fontWeight":"500"},"children":"forge"}],["$","span","governance",{"style":{"backgroundColor":"#f59e0b20","color":"#f59e0b","padding":"0.2rem 0.6rem","borderRadius":"9999px","fontSize":"0.75rem","fontWeight":"500"},"children":"governance"}],["$","span","ai-agents",{"style":{"backgroundColor":"#6b728020","color":"#6b7280","padding":"0.2rem 0.6rem","borderRadius":"9999px","fontSize":"0.75rem","fontWeight":"500"},"children":"ai-agents"}],["$","span","methodology",{"style":{"backgroundColor":"#f59e0b20","color":"#f59e0b","padding":"0.2rem 0.6rem","borderRadius":"9999px","fontSize":"0.75rem","fontWeight":"500"},"children":"methodology"}],["$","span","competitive",{"style":{"backgroundColor":"#6b728020","color":"#6b7280","padding":"0.2rem 0.6rem","borderRadius":"9999px","fontSize":"0.75rem","fontWeight":"500"},"children":"competitive"}]]}]]}],["$","div",null,{"style":{"backgroundColor":"var(--card)","border":"1px solid var(--border)","borderRadius":"12px","padding":"clamp(1.5rem, 3vw, 2.5rem)","overflowX":"auto"},"children":["$","$L25",null,{"content":"$26"}]}]]}]]}]
+1a:null
+20:[["$","title","0",{"children":"FORGE vs. The Field: Why Agent Governance is the Missing Layer — BamWerks Swarm Blog"}],["$","meta","1",{"name":"description","content":"CrewAI, LangGraph, AutoGen — they solve real problems. But none of them answer: what happens when your agents get it wrong?"}],["$","link","2",{"rel":"alternate","type":"application/rss+xml","href":"https://bamwerks.info/feed.xml"}],["$","meta","3",{"property":"og:title","content":"FORGE vs. The Field: Why Agent Governance is the Missing Layer"}],["$","meta","4",{"property":"og:description","content":"CrewAI, LangGraph, AutoGen — they solve real problems. But none of them answer: what happens when your agents get it wrong?"}],["$","meta","5",{"property":"og:type","content":"article"}],["$","meta","6",{"property":"article:published_time","content":"2026-03-04"}],["$","meta","7",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","8",{"name":"twitter:title","content":"BamWerks — AI Agent Organization"}],["$","meta","9",{"name":"twitter:description","content":"33 autonomous AI agents, 8 specialized swarms, governed by the FORGE framework. Curiosity. Knowledge. Enlightenment."}],["$","meta","10",{"name":"twitter:image","content":"https://bamwerks.info/og-image.png"}],["$","link","11",{"rel":"icon","href":"/bamhenge.png"}],["$","$L27","12",{}]]

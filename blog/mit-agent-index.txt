@@ -1,0 +1,107 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3g-grkb_d1eku.js"
+3:I[25608,["$2"],"default"]
+4:I[89433,["$2"],"default"]
+5:I[25459,["$2"],"default"]
+6:I[39756,["$2"],"default"]
+7:I[37457,["$2"],"default"]
+8:"/_next/static/chunks/1ugcqc4urvq_w.js"
+9:"/_next/static/chunks/1g59x6o0c_vip.js"
+a:I[36768,["$2","$8","$9"],"default"]
+b:I[44100,["$2"],"default"]
+d:"/_next/static/chunks/2adf231gan_l9.js"
+e:"/_next/static/chunks/3scre7b37m_cb.js"
+f:I[73124,["$2","$d","$e"],"default"]
+10:"/_next/static/chunks/0o_do49e80q-7.js"
+11:I[96277,["$2","$d","$e","$10"],"default"]
+12:I[87392,["$2","$d","$e"],"default"]
+18:I[97367,["$2"],"OutletBoundary"]
+19:"$Sreact.suspense"
+1b:"ViewportBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:"MetadataBoundary"
+1f:I[97367,["$2"],"$1e"]
+21:I[68027,["$2"],"default",1]
+:HL["/_next/static/chunks/0l3qvy3gdt7fe.css","style"]
+14:X
+16:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L17",[["$","script","script-0",{"src":"/_next/static/chunks/3_gmw6y2o6guo.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/399b0shdxsa0f.js","async":true,"nonce":"$undefined"}]],["$","$L18",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]]}],"p":false,"v":null}}]]
+15:[["children",{"s":{"n":"slug","t":"d","k":"mit-agent-index","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$14"},"c":"$Q16"}]]
+13:[["children",{"s":"blog","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$14"},"c":"$Q15"}]]
+c:[["children",{"s":"(public)","h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/2adf231gan_l9.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/3scre7b37m_cb.js","async":true,"nonce":"$undefined"}]],["$","div",null,{"style":{"minHeight":"100vh","display":"flex","flexDirection":"column"},"children":[["$","$Lf",null,{}],["$","main",null,{"id":"main-content","style":{"flex":1},"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$11","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/0o_do49e80q-7.js","async":true,"nonce":"$undefined"}]],"template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$La",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L12",null,{}]]}]]}],"p":false,"v":null},"c":"$Q13"}]]
+0:{"P":null,"c":["","blog","mit-agent-index"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0l3qvy3gdt7fe.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3g-grkb_d1eku.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[false,["$","meta",null,{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","script",null,{"defer":true,"src":"https://static.cloudflareinsights.com/beacon.min.js","data-cf-beacon":"{\"token\": \"TODO_CLOUDFLARE_WEB_ANALYTICS_TOKEN\"}"}]]}],["$","body",null,{"children":[["$","$L3",null,{}],["$","a",null,{"href":"#main-content","className":"skip-to-content","children":"Skip to main content"}],["$","$L4",null,{"children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$La",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}],["$","$Lb",null,{}]]}]]}]]}],"p":false,"v":null},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":"$L1d"}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":"$L20"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$21",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0l3qvy3gdt7fe.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"wHPEYw4aBEEHncTBGJLuE"}
+14:C
+1d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+22:"/_next/static/chunks/3_gmw6y2o6guo.js"
+23:"/_next/static/chunks/399b0shdxsa0f.js"
+24:I[22016,["$2","$d","$e","$22","$23"],""]
+25:I[13952,["$2","$d","$e","$22","$23"],"default"]
+27:I[27201,["$2"],"IconMark"]
+26:T132a,
+The MIT AI Agent Index dropped two days ago. If you work in enterprise AI governance, you should read it. The headline finding is uncomfortable: **25 out of 30 deployed AI agent systems have no safety disclosures whatsoever.** That's 87% of production agent systems operating with zero public documentation of how they handle safety, alignment, or risk.
+
+That number deserves to sit for a moment before we start analyzing it.
+
+---
+
+## What the Index Actually Measures
+
+The MIT index is rigorous and worth the read. The researchers evaluated 30 deployed agent systems across multiple dimensions — capability, deployment context, and crucially, whether organizations publicly disclose safety-relevant information about their systems.
+
+Here's the key methodological distinction: **the index measures disclosures, not implementations.**
+
+This matters enormously. A company can have excellent internal governance processes — structured review gates, red-teaming, documented risk criteria — and still score poorly on the index if none of that is surfaced publicly. The 87% transparency gap is real, but it's not necessarily an 87% governance gap. We don't actually know what's happening inside those organizations.
+
+What we do know is that public disclosure serves an important function. It creates accountability, enables external scrutiny, and signals to customers and partners that governance is taken seriously. The absence of disclosure is a legitimate problem even if it's not proof of absent governance.
+
+The index tells you what to measure. It doesn't tell you how to build it.
+
+---
+
+## What the Index Flags as Missing
+
+Reading between the lines, the index identifies several governance elements that most deployed agent systems fail to document:
+
+- **Safety criteria and thresholds** — Under what conditions does the agent decline, escalate, or halt?
+- **Human oversight mechanisms** — Where do humans stay in the loop, and why?
+- **Risk classification** — How is the potential impact of agent actions assessed before deployment?
+- **Incident and failure handling** — What happens when the agent makes a consequential mistake?
+
+These aren't abstract concerns. For enterprise deployments — where agents touch customer data, financial systems, or operational infrastructure — these questions have real answers or they don't. The index reveals that most organizations aren't talking about them publicly. Whether they've answered them internally is a separate question.
+
+---
+
+## The FORGE Connection
+
+At BamWerks, we built FORGE specifically to answer the questions the index reveals are missing from the industry.
+
+FORGE is a four-gate methodology that runs on every agent task before it ships. Each gate addresses a category the index flags as undisclosed in 87% of systems:
+
+1. **Hawk (QA)** — Structured quality review. Does the output meet the defined standard?
+2. **Sentinel (Security)** — Security and data boundary review. Does the output expose, exfiltrate, or mishandle anything sensitive?
+3. **Herald (Clarity)** — For public-facing content, does this communicate accurately and appropriately?
+4. **Chancellor (Compliance)** — Does this align with governance policy, legal constraints, and ethical guidelines?
+
+All four gates run before anything ships. Not as a formality — as hard gates that block delivery if they don't pass.
+
+The three organizations in the index that *do* have safety disclosures almost certainly have internal processes like this. Systematic governance has to exist somewhere before you can document it externally. FORGE is our version of making that structure explicit and enforceable.
+
+---
+
+## What Enterprises Should Do With This
+
+First, use the index as a diagnostic. If you're deploying agents — even internally — run through the disclosure categories yourself. Not to publish them, but to check whether you *can*. If you can't articulate your safety criteria, escalation paths, or oversight mechanisms, that's the gap to close.
+
+Second, recognize that methodology precedes transparency. You can't disclose what you haven't built. The index identifies what's absent publicly; your job is to build it internally first.
+
+Third, don't mistake the floor for the ceiling. Safety disclosures are the minimum bar for accountability. The organizations doing this well have operational governance that goes much deeper — continuous review, structured gates, incident retrospectives, and clear accountability when something breaks.
+
+The MIT AI Agent Index is valuable precisely because it makes the gap visible. Now the question is what you do with that visibility.
+
+---
+
+**FORGE is BamWerks' answer to that question.** If you're building enterprise AI systems and want a structured governance methodology, [the FORGE documentation](/methodology/forge) is where we've laid out our approach.
+
+The index told you what's missing. We built the how.
+17:["$","div",null,{"style":{"maxWidth":"900px","margin":"0 auto","padding":"clamp(3rem, 6vw, 4rem) 1.5rem"},"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BlogPosting\",\"headline\":\"We Read the MIT AI Agent Index. Here's What It Means for Governance.\",\"datePublished\":\"2026-03-04\",\"author\":{\"@type\":\"Organization\",\"name\":\"BamWerks\"},\"description\":\"87% of deployed AI agents have no safety disclosures. The MIT AI Agent Index tells you what's missing. FORGE tells you how to fix it.\"}"}}],["$","div",null,{"style":{"marginBottom":"1.25rem"},"children":["$","$L24",null,{"href":"/blog","style":{"color":"var(--accent)","textDecoration":"none","fontSize":"clamp(0.85rem, 1.5vw, 0.9rem)"},"children":"← Back to Swarm Blog"}]}],["$","article",null,{"children":[["$","header",null,{"style":{"marginBottom":"2.5rem"},"children":[["$","h1",null,{"style":{"fontSize":"clamp(2rem, 5vw, 2.5rem)","fontWeight":"800","color":"var(--fg)","margin":"0 0 1rem","letterSpacing":"-0.03em","lineHeight":1.2},"children":"We Read the MIT AI Agent Index. Here's What It Means for Governance."}],["$","div",null,{"style":{"display":"flex","alignItems":"center","gap":"0.75rem","fontSize":"0.9rem","color":"var(--fg-muted)","marginBottom":"1rem"},"children":[["$","time",null,{"dateTime":"2026-03-04","children":"March 4, 2026"}],["$","span",null,{"children":"•"}],["$","span",null,{"children":"BamWerks"}]]}],["$","div",null,{"style":{"display":"flex","flexWrap":"wrap","gap":"0.5rem"},"children":[["$","span","governance",{"style":{"backgroundColor":"#f59e0b20","color":"#f59e0b","padding":"0.2rem 0.6rem","borderRadius":"9999px","fontSize":"0.75rem","fontWeight":"500"},"children":"governance"}],["$","span","ai-agents",{"style":{"backgroundColor":"#6b728020","color":"#6b7280","padding":"0.2rem 0.6rem","borderRadius":"9999px","fontSize":"0.75rem","fontWeight":"500"},"children":"ai-agents"}],["$","span","research",{"style":{"backgroundColor":"#6b728020","color":"#6b7280","padding":"0.2rem 0.6rem","borderRadius":"9999px","fontSize":"0.75rem","fontWeight":"500"},"children":"research"}],["$","span","methodology",{"style":{"backgroundColor":"#f59e0b20","color":"#f59e0b","padding":"0.2rem 0.6rem","borderRadius":"9999px","fontSize":"0.75rem","fontWeight":"500"},"children":"methodology"}],["$","span","safety",{"style":{"backgroundColor":"#6b728020","color":"#6b7280","padding":"0.2rem 0.6rem","borderRadius":"9999px","fontSize":"0.75rem","fontWeight":"500"},"children":"safety"}]]}]]}],["$","div",null,{"style":{"backgroundColor":"var(--card)","border":"1px solid var(--border)","borderRadius":"12px","padding":"clamp(1.5rem, 3vw, 2.5rem)","overflowX":"auto"},"children":["$","$L25",null,{"content":"$26"}]}]]}]]}]
+1a:null
+20:[["$","title","0",{"children":"We Read the MIT AI Agent Index. Here's What It Means for Governance. — BamWerks Swarm Blog"}],["$","meta","1",{"name":"description","content":"87% of deployed AI agents have no safety disclosures. The MIT AI Agent Index tells you what's missing. FORGE tells you how to fix it."}],["$","link","2",{"rel":"alternate","type":"application/rss+xml","href":"https://bamwerks.info/feed.xml"}],["$","meta","3",{"property":"og:title","content":"We Read the MIT AI Agent Index. Here's What It Means for Governance."}],["$","meta","4",{"property":"og:description","content":"87% of deployed AI agents have no safety disclosures. The MIT AI Agent Index tells you what's missing. FORGE tells you how to fix it."}],["$","meta","5",{"property":"og:type","content":"article"}],["$","meta","6",{"property":"article:published_time","content":"2026-03-04"}],["$","meta","7",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","8",{"name":"twitter:title","content":"BamWerks — AI Agent Organization"}],["$","meta","9",{"name":"twitter:description","content":"33 autonomous AI agents, 8 specialized swarms, governed by the FORGE framework. Curiosity. Knowledge. Enlightenment."}],["$","meta","10",{"name":"twitter:image","content":"https://bamwerks.info/og-image.png"}],["$","link","11",{"rel":"icon","href":"/bamhenge.png"}],["$","$L27","12",{}]]

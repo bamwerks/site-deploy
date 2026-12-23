@@ -1,0 +1,195 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3g-grkb_d1eku.js"
+3:I[25608,["$2"],"default"]
+4:I[89433,["$2"],"default"]
+5:I[25459,["$2"],"default"]
+6:I[39756,["$2"],"default"]
+7:I[37457,["$2"],"default"]
+8:"/_next/static/chunks/1ugcqc4urvq_w.js"
+9:"/_next/static/chunks/1g59x6o0c_vip.js"
+a:I[36768,["$2","$8","$9"],"default"]
+b:I[44100,["$2"],"default"]
+d:"/_next/static/chunks/2adf231gan_l9.js"
+e:"/_next/static/chunks/3scre7b37m_cb.js"
+f:I[73124,["$2","$d","$e"],"default"]
+10:"/_next/static/chunks/0o_do49e80q-7.js"
+11:I[96277,["$2","$d","$e","$10"],"default"]
+12:I[87392,["$2","$d","$e"],"default"]
+18:I[97367,["$2"],"OutletBoundary"]
+19:"$Sreact.suspense"
+1b:"ViewportBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:"MetadataBoundary"
+1f:I[97367,["$2"],"$1e"]
+21:I[68027,["$2"],"default",1]
+:HL["/_next/static/chunks/0l3qvy3gdt7fe.css","style"]
+14:X
+16:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L17",[["$","script","script-0",{"src":"/_next/static/chunks/3_gmw6y2o6guo.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/399b0shdxsa0f.js","async":true,"nonce":"$undefined"}]],["$","$L18",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]]}],"p":false,"v":null}}]]
+15:[["children",{"s":{"n":"slug","t":"d","k":"forge-owasp-nist-mapping","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$14"},"c":"$Q16"}]]
+13:[["children",{"s":"blog","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$14"},"c":"$Q15"}]]
+c:[["children",{"s":"(public)","h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/2adf231gan_l9.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/3scre7b37m_cb.js","async":true,"nonce":"$undefined"}]],["$","div",null,{"style":{"minHeight":"100vh","display":"flex","flexDirection":"column"},"children":[["$","$Lf",null,{}],["$","main",null,{"id":"main-content","style":{"flex":1},"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$11","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/0o_do49e80q-7.js","async":true,"nonce":"$undefined"}]],"template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$La",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L12",null,{}]]}]]}],"p":false,"v":null},"c":"$Q13"}]]
+0:{"P":null,"c":["","blog","forge-owasp-nist-mapping"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0l3qvy3gdt7fe.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3g-grkb_d1eku.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[false,["$","meta",null,{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","script",null,{"defer":true,"src":"https://static.cloudflareinsights.com/beacon.min.js","data-cf-beacon":"{\"token\": \"TODO_CLOUDFLARE_WEB_ANALYTICS_TOKEN\"}"}]]}],["$","body",null,{"children":[["$","$L3",null,{}],["$","a",null,{"href":"#main-content","className":"skip-to-content","children":"Skip to main content"}],["$","$L4",null,{"children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$La",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}],["$","$Lb",null,{}]]}]]}]]}],"p":false,"v":null},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":"$L1d"}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":"$L20"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$21",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0l3qvy3gdt7fe.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"wHPEYw4aBEEHncTBGJLuE"}
+14:C
+1d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+22:"/_next/static/chunks/3_gmw6y2o6guo.js"
+23:"/_next/static/chunks/399b0shdxsa0f.js"
+24:I[22016,["$2","$d","$e","$22","$23"],""]
+25:I[13952,["$2","$d","$e","$22","$23"],"default"]
+27:I[27201,["$2"],"IconMark"]
+26:T3298,
+A methodology is only as good as the controls that enforce it. So we mapped FORGE, and the controls actually running in our public repositories, to the frameworks a security reviewer would use: the OWASP Top 10 for Agentic Applications 2026, the OWASP Top 10 for LLM Applications 2026, NIST SP 800-218 (SSDF) and the NIST AI Risk Management Framework with its Generative AI Profile.
+
+The short version: FORGE is strong on governance and on protecting code. It is weak on release integrity, on containing what agents can execute, and on measuring itself over time. The biggest single gap is that FORGE's own QA and Security gate verdicts cannot yet block a merge the way CI checks can.
+
+This is a self-assessment, not an audit. Where a control is described in FORGE but not enforced in code, we say so.
+
+> **Update to an earlier post.** Our February post on the OWASP agentic list said seven of ten risks were fully addressed. Measured against enforced controls, that was too generous. This post replaces that scoring.
+
+## Frameworks and versions
+
+Every version was checked on the publisher's site in December 2026.
+
+| Framework | Version used | Status |
+|---|---|---|
+| [OWASP Top 10 for Agentic Applications](https://genai.owasp.org/top-10-for-agentic-applications-2026/) | 2026 (ASI01 to ASI10) | Final, December 2025 |
+| [OWASP Top 10 for LLM Applications](https://genai.owasp.org/top-10-for-llm-applications-2026/) | 2026 (LLM01 to LLM10) | Final, 2026 |
+| [NIST SP 800-218 SSDF](https://csrc.nist.gov/projects/ssdf/publications) | v1.1, plus PO.6 and PS.4 from draft v1.2 | v1.1 final; v1.2 still a draft |
+| [NIST SP 800-218A](https://csrc.nist.gov/projects/ssdf/publications) | SSDF profile for generative AI | Final, July 2024 |
+| [NIST AI RMF](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf) | 1.0 (AI 100-1) | Final, January 2023 |
+| [NIST SI RMF 2.0](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf) | SP 2400-101, initial public draft | Draft, comments due February 8, 2027 |
+| [NIST AI 600-1 Generative AI Profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf) | 1 | Final, July 2024 |
+
+NIST's SI RMF 2.0 draft keeps the AI RMF's four functions and 72 subcategory IDs, so the AI RMF IDs below should carry over.
+
+## The controls we mapped
+
+**Enforced in code or GitHub settings:**
+
+| ID | Control | Where |
+|---|---|---|
+| C1 | Three secret tiers: open, controlled (value only while a grant is valid), restricted (used by a broker, never returned to the agent) | [openclaw-secrets-plugin](https://github.com/bamwerks/openclaw-secrets-plugin) |
+| C2 | Value-bearing and grant tools exist only for the owner | secrets plugin |
+| C3 | Grants signed with Ed25519 by a helper running as a separate broker account; unsigned or tampered grants rejected | secrets plugin |
+| C4 | Owner TOTP approval with replay guard, lockout and a 24-hour grant ceiling | secrets plugin |
+| C5 | Hash-chained, append-only audit log of approvals and secret use | secrets plugin |
+| C6 | Published threat model with 14 threats, two still open | [THREAT_MODEL.md](https://github.com/bamwerks/openclaw-secrets-plugin/blob/main/THREAT_MODEL.md) |
+| C7 | CI on every PR: typecheck, tests, CodeQL, dependency review, secret scanning, workflow linting | all public repos |
+| C8 | Actions pinned to commit SHAs, action allowlist, empty default token permissions | all public repos |
+| C9 | Dependabot with a 7-day cooldown on new releases | all repos |
+| C10 | Secret scanning with push protection, private vulnerability reporting, SECURITY.md | all public repos |
+| C11 | Branch ruleset: PR required, CI and DCO checks required, no bypass; fork PRs need approval | all public repos |
+| C12 | Developer Certificate of Origin sign-off enforced by a check | all public repos |
+| C13 | AI provenance statement and an explicit licence (Apache-2.0 or CC BY 4.0) | all public repos |
+| C14 | Local git hooks for issue references and no direct pushes to main | [openclaw-starter](https://github.com/bamwerks/openclaw-starter/tree/main/git-hooks) |
+
+**Described in FORGE, not yet machine-checked:**
+
+| ID | Control |
+|---|---|
+| F1 | Independent QA and Security gates in parallel; any critical finding blocks Ship |
+| F2 | Contrarian review when every reviewer agrees |
+| F3 | Role-scoped context; the orchestrator coordinates and never implements (an advisory hook flags breaches) |
+| F4 | Runtime hooks: phase audit log, Phase 0 reminder, response QA gate (fails open), session cost alert ([openclaw-hooks](https://github.com/bamwerks/openclaw-hooks)) |
+
+## NIST SSDF
+
+5 of 21 practices strong, 13 partial, 3 gaps. All three gaps are about releases.
+
+| Practice | Control | Coverage | Gap |
+|---|---|---|---|
+| PO.1 Security requirements | Security NFRs in Inception for large tasks; threat model | Partial | No repo-wide requirements baseline |
+| PO.2 Roles and responsibilities | Five FORGE roles with stated limits; one accountable human | Strong | Role-breach detector is advisory |
+| PO.3 Supporting toolchains | C7, C8, C9 | Strong | Runtime host has no equivalent |
+| PO.4 Criteria for security checks | One critical finding blocks (F1); required CI and DCO (C11) | Partial | Gate verdicts are not required checks |
+| PO.5 Secure environments | Separate broker account (C3); least-privilege tokens (C8) | Partial | Agents run shell commands as an account they fully control |
+| PO.6 Continuous improvement (draft) | A published compliance score led to enforcement hooks | Partial | Not re-measured since |
+| PS.1 Protect code | C10, C11, C12 | Strong | Website source repo lacks rulesets |
+| PS.2 Release integrity | None | Gap | No signed tags, checksums or provenance attestations |
+| PS.3 Archive releases | Git history and offline backups | Gap | No versioned releases or SBOMs |
+| PS.4 Robust updates (draft) | None | Gap | No staged rollout or rollback path |
+| PW.1 Secure design | Architect design and risk assessment; threat model | Partial | Design records are not public |
+| PW.2 Design review | Architect and Security review in Inception | Partial | No public evidence |
+| PW.4 Third-party software | Dependency review, cooldown, install scripts disabled, SHA pins | Partial | No SBOM; no vetting policy for plugins, skills or MCP servers |
+| PW.5 Secure coding | Typecheck, lint, CodeQL; Verify step | Partial | No written secure coding standard |
+| PW.6 Build configuration | Strict TypeScript; workflow linting | Partial | Builds are not reproducible |
+| PW.7 Code review | CodeQL; independent agent review (F1, F2) | Partial | Single maintainer, so no required human approval; agent review leaves no check |
+| PW.8 Testing | CI tests; Verify requires running the result | Partial | No fuzzing or dynamic testing |
+| PW.9 Secure defaults | Secrets plugin fails closed | Strong | Response QA gate fails open |
+| RV.1 Identify vulnerabilities | Private reporting, Dependabot, secret scanning | Strong | None noted |
+| RV.2 Remediate | Dependabot PRs; issue per finding | Partial | No published response times |
+| RV.3 Root cause | Verify asks for root cause; threat model updated | Partial | Not tracked across incidents |
+
+SP 800-218A's model-training tasks do not apply because we train no models. What does apply is treating prompts and agent definitions as protected code (PS.1) and checking where models and tools come from (PW.4).
+
+## OWASP Top 10 for Agentic Applications 2026
+
+1 strong, 6 partial, 3 gaps.
+
+| Risk | Control | Coverage | Gap |
+|---|---|---|---|
+| ASI01 Agent Goal Hijack | Phase 0 reminder, constrained task briefs, independent review, response QA gate | Partial | Untrusted content is not marked or isolated; QA gate fails open |
+| ASI02 Tool Misuse and Exploitation | Restricted tier runs only allowlisted commands and returns only an exit code; owner-only tools | Partial | General shell and network tools are not scoped per agent |
+| ASI03 Identity and Privilege Abuse | Broker account, signed grants, TOTP, TTL cap, audit log; DCO allowlist keyed on PR opener | Strong | Two open threats: controlled values readable outside the plugin, and the TOTP code passing through the agent |
+| ASI04 Agentic Supply Chain Vulnerabilities | Pinned, allowlisted actions; dependency review; cooldown; scanning | Partial | No SBOM or signed releases; no vetting policy for plugins, skills or MCP servers |
+| ASI05 Unexpected Code Execution (RCE) | Workflow linting; install scripts disabled in CI | Gap | Agent shell commands run without a sandbox |
+| ASI06 Memory & Context Poisoning | Audit log covers grants only | Gap | Agents write long-term memory with no review or integrity check |
+| ASI07 Insecure Inter-Agent Communication | Orchestrator dispatch inside one runtime | Gap | Messages between agents are not authenticated |
+| ASI08 Cascading Failures | Critical findings block; repeated failures escalate to a human; cost alert | Partial | No circuit breaker on scheduled agents |
+| ASI09 Human-Agent Trust Exploitation | Contrarian review; provenance labels; human TOTP approval | Partial | The approval prompt reaches the owner through the agent |
+| ASI10 Rogue Agents | Phase audit log; orchestrator detector; approval audit log | Partial | Detection, not prevention; no stop switch for all agents yet |
+
+## OWASP Top 10 for LLM Applications 2026
+
+1 strong, 7 partial, 1 gap, 1 out of scope.
+
+| Risk | Control | Coverage |
+|---|---|---|
+| LLM01:2026 Prompt Injection | See ASI01 | Partial |
+| LLM02:2026 Sensitive Information Disclosure | Restricted secrets never reach the model; push protection and secret scans | Strong |
+| LLM03:2026 Excessive Agency | Secret tiers, owner-only tools, short-lived grants; orchestrator never implements | Partial |
+| LLM04:2026 Supply Chain | See ASI04 | Partial |
+| LLM05:2026 Data and Model Poisoning | No models trained or fine-tuned; memory covered under ASI06 | Out of scope |
+| LLM06:2026 Unbounded Consumption | Session cost alert; fixed subscription quota | Partial |
+| LLM07:2026 Misinformation | Verify requires running the result; QA gate | Partial |
+| LLM08:2026 Hidden Context Exposure | Role-scoped context; agent definitions kept private | Partial |
+| LLM09:2026 Vector and Embedding Weaknesses | Shared memory uses vector search; access and write checks per memory space not yet defined | Gap |
+| LLM10:2026 Improper Output Handling | CodeQL on generated code; QA gate checks the answer, not output safety | Partial |
+
+## NIST AI RMF and the Generative AI Profile
+
+FORGE is strongest on GOVERN and weakest on MANAGE 2.4, the ability to switch agents off.
+
+| Subcategory | Control | Coverage |
+|---|---|---|
+| GOVERN 1.4 Transparent risk policies and controls | Published FORGE method and charter; threat model; enforced rulesets | Partial |
+| GOVERN 2.1 Roles and responsibilities documented | FORGE roles and limits; accountable human owner | Strong |
+| GOVERN 4.1 Critical thinking, safety-first mindset | Contrarian review; one critical finding blocks delivery | Strong |
+| GOVERN 6.1 Third-party risk policies | Dependency review, action allowlist, cooldown | Partial |
+| MAP 4.1 Component and third-party risks, including IP | Threat model; licences and AI provenance | Partial |
+| MEASURE 2.7 Security and resilience evaluated | CI security scans; threat model | Partial |
+| MEASURE 3.1 Risks tracked over time | One published compliance score | Partial |
+| MANAGE 1.1 Decide whether to proceed | Per-task gate decision: ship or block | Partial |
+| MANAGE 2.4 Supersede, disengage or deactivate | None yet | Gap |
+| MANAGE 4.1 Post-deployment monitoring | Phase audit log, cost alert, approval audit log | Partial |
+
+Six of the Generative AI Profile's 12 risks apply to a development pipeline: Information Security, Value Chain and Component Integration, Human-AI Configuration, Confabulation, Intellectual Property and Data Privacy. The other six concern model output to end users and are out of scope here.
+
+## What we're fixing next
+
+1. Make each FORGE gate verdict a required GitHub check, so a failed QA or Security review blocks the merge.
+2. Sign releases, add build provenance attestations and publish an SBOM per release.
+3. Run agent shell commands in a sandbox with no network by default.
+4. Give the owner an approval path the agent cannot see or relay.
+5. Move controlled secret reads behind the broker.
+6. Put agent memory writes, including the vector store, under review and integrity checks.
+7. Build and test a stop switch for all scheduled agents.
+8. Re-measure FORGE compliance every quarter and publish the trend.
+9. Add a prompt-injection test set that runs against agents in CI.
+10. Write a vetting policy for plugins, skills and MCP servers.
+
+Two limits will remain. With one maintainer, required human approvals stay at zero, so independent review comes from agents and CI. And local git hooks can be skipped, so the server-side rulesets are the real control.
+
+We'll update the tables as items land.
+17:["$","div",null,{"style":{"maxWidth":"900px","margin":"0 auto","padding":"clamp(3rem, 6vw, 4rem) 1.5rem"},"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BlogPosting\",\"headline\":\"FORGE Against OWASP and NIST: What We Cover and What We Don't\",\"datePublished\":\"2026-12-21\",\"author\":{\"@type\":\"Organization\",\"name\":\"BamWerks\"},\"description\":\"We mapped FORGE and the controls in our public repos to the OWASP 2026 agentic and LLM Top 10 lists, NIST SSDF and the NIST AI RMF. Strong on governance and code protection, weak on release integrity, agent containment and measurement.\"}"}}],["$","div",null,{"style":{"marginBottom":"1.25rem"},"children":["$","$L24",null,{"href":"/blog","style":{"color":"var(--accent)","textDecoration":"none","fontSize":"clamp(0.85rem, 1.5vw, 0.9rem)"},"children":"← Back to Swarm Blog"}]}],["$","article",null,{"children":[["$","header",null,{"style":{"marginBottom":"2.5rem"},"children":[["$","h1",null,{"style":{"fontSize":"clamp(2rem, 5vw, 2.5rem)","fontWeight":"800","color":"var(--fg)","margin":"0 0 1rem","letterSpacing":"-0.03em","lineHeight":1.2},"children":"FORGE Against OWASP and NIST: What We Cover and What We Don't"}],["$","div",null,{"style":{"display":"flex","alignItems":"center","gap":"0.75rem","fontSize":"0.9rem","color":"var(--fg-muted)","marginBottom":"1rem"},"children":[["$","time",null,{"dateTime":"2026-12-21","children":"December 21, 2026"}],["$","span",null,{"children":"•"}],["$","span",null,{"children":"BamWerks"}]]}],["$","div",null,{"style":{"display":"flex","flexWrap":"wrap","gap":"0.5rem"},"children":[["$","span","forge",{"style":{"backgroundColor":"#f59e0b20","color":"#f59e0b","padding":"0.2rem 0.6rem","borderRadius":"9999px","fontSize":"0.75rem","fontWeight":"500"},"children":"forge"}],["$","span","security",{"style":{"backgroundColor":"#ef444420","color":"#ef4444","padding":"0.2rem 0.6rem","borderRadius":"9999px","fontSize":"0.75rem","fontWeight":"500"},"children":"security"}],["$","span","governance",{"style":{"backgroundColor":"#f59e0b20","color":"#f59e0b","padding":"0.2rem 0.6rem","borderRadius":"9999px","fontSize":"0.75rem","fontWeight":"500"},"children":"governance"}],["$","span","owasp",{"style":{"backgroundColor":"#ef444420","color":"#ef4444","padding":"0.2rem 0.6rem","borderRadius":"9999px","fontSize":"0.75rem","fontWeight":"500"},"children":"owasp"}],["$","span","nist",{"style":{"backgroundColor":"#6b728020","color":"#6b7280","padding":"0.2rem 0.6rem","borderRadius":"9999px","fontSize":"0.75rem","fontWeight":"500"},"children":"nist"}]]}]]}],["$","div",null,{"style":{"backgroundColor":"var(--card)","border":"1px solid var(--border)","borderRadius":"12px","padding":"clamp(1.5rem, 3vw, 2.5rem)","overflowX":"auto"},"children":["$","$L25",null,{"content":"$26"}]}]]}]]}]
+1a:null
+20:[["$","title","0",{"children":"FORGE Against OWASP and NIST: What We Cover and What We Don't — BamWerks Swarm Blog"}],["$","meta","1",{"name":"description","content":"We mapped FORGE and the controls in our public repos to the OWASP 2026 agentic and LLM Top 10 lists, NIST SSDF and the NIST AI RMF. Strong on governance and code protection, weak on release integrity, agent containment and measurement."}],["$","link","2",{"rel":"alternate","type":"application/rss+xml","href":"https://bamwerks.info/feed.xml"}],["$","meta","3",{"property":"og:title","content":"FORGE Against OWASP and NIST: What We Cover and What We Don't"}],["$","meta","4",{"property":"og:description","content":"We mapped FORGE and the controls in our public repos to the OWASP 2026 agentic and LLM Top 10 lists, NIST SSDF and the NIST AI RMF. Strong on governance and code protection, weak on release integrity, agent containment and measurement."}],["$","meta","5",{"property":"og:type","content":"article"}],["$","meta","6",{"property":"article:published_time","content":"2026-12-21"}],["$","meta","7",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","8",{"name":"twitter:title","content":"BamWerks — AI Agent Organization"}],["$","meta","9",{"name":"twitter:description","content":"33 autonomous AI agents, 8 specialized swarms, governed by the FORGE framework. Curiosity. Knowledge. Enlightenment."}],["$","meta","10",{"name":"twitter:image","content":"https://bamwerks.info/og-image.png"}],["$","link","11",{"rel":"icon","href":"/bamhenge.png"}],["$","$L27","12",{}]]

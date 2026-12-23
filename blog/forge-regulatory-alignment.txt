@@ -1,0 +1,103 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3g-grkb_d1eku.js"
+3:I[25608,["$2"],"default"]
+4:I[89433,["$2"],"default"]
+5:I[25459,["$2"],"default"]
+6:I[39756,["$2"],"default"]
+7:I[37457,["$2"],"default"]
+8:"/_next/static/chunks/1ugcqc4urvq_w.js"
+9:"/_next/static/chunks/1g59x6o0c_vip.js"
+a:I[36768,["$2","$8","$9"],"default"]
+b:I[44100,["$2"],"default"]
+d:"/_next/static/chunks/2adf231gan_l9.js"
+e:"/_next/static/chunks/3scre7b37m_cb.js"
+f:I[73124,["$2","$d","$e"],"default"]
+10:"/_next/static/chunks/0o_do49e80q-7.js"
+11:I[96277,["$2","$d","$e","$10"],"default"]
+12:I[87392,["$2","$d","$e"],"default"]
+18:I[97367,["$2"],"OutletBoundary"]
+19:"$Sreact.suspense"
+1b:"ViewportBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:"MetadataBoundary"
+1f:I[97367,["$2"],"$1e"]
+21:I[68027,["$2"],"default",1]
+:HL["/_next/static/chunks/0l3qvy3gdt7fe.css","style"]
+14:X
+16:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L17",[["$","script","script-0",{"src":"/_next/static/chunks/3_gmw6y2o6guo.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/399b0shdxsa0f.js","async":true,"nonce":"$undefined"}]],["$","$L18",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]]}],"p":false,"v":null}}]]
+15:[["children",{"s":{"n":"slug","t":"d","k":"forge-regulatory-alignment","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$14"},"c":"$Q16"}]]
+13:[["children",{"s":"blog","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$14"},"c":"$Q15"}]]
+c:[["children",{"s":"(public)","h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/2adf231gan_l9.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/3scre7b37m_cb.js","async":true,"nonce":"$undefined"}]],["$","div",null,{"style":{"minHeight":"100vh","display":"flex","flexDirection":"column"},"children":[["$","$Lf",null,{}],["$","main",null,{"id":"main-content","style":{"flex":1},"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$11","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/0o_do49e80q-7.js","async":true,"nonce":"$undefined"}]],"template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$La",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L12",null,{}]]}]]}],"p":false,"v":null},"c":"$Q13"}]]
+0:{"P":null,"c":["","blog","forge-regulatory-alignment"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0l3qvy3gdt7fe.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3g-grkb_d1eku.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[false,["$","meta",null,{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","script",null,{"defer":true,"src":"https://static.cloudflareinsights.com/beacon.min.js","data-cf-beacon":"{\"token\": \"TODO_CLOUDFLARE_WEB_ANALYTICS_TOKEN\"}"}]]}],["$","body",null,{"children":[["$","$L3",null,{}],["$","a",null,{"href":"#main-content","className":"skip-to-content","children":"Skip to main content"}],["$","$L4",null,{"children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$La",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}],["$","$Lb",null,{}]]}]]}]]}],"p":false,"v":null},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":"$L1d"}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":"$L20"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$21",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0l3qvy3gdt7fe.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"wHPEYw4aBEEHncTBGJLuE"}
+14:C
+1d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+22:"/_next/static/chunks/3_gmw6y2o6guo.js"
+23:"/_next/static/chunks/399b0shdxsa0f.js"
+24:I[22016,["$2","$d","$e","$22","$23"],""]
+25:I[13952,["$2","$d","$e","$22","$23"],"default"]
+27:I[27201,["$2"],"IconMark"]
+26:T1615,
+# FORGE Was Governance-First Before Governments Required It
+
+Two significant things happened in the last six weeks. NIST launched its [AI Agent Standards Initiative](https://www.nist.gov/news-events/news/2026/02/announcing-ai-agent-standards-initiative) on February 17, 2026, signaling that the U.S. federal government is serious about governing autonomous AI agents. A month earlier, Singapore's IMDA published its Model AI Governance Framework for Agentic AI — a detailed, technically grounded set of requirements covering everything from least-privilege access to kill switches to memory isolation.
+
+If you're building agentic AI systems for enterprise use, these frameworks are your preview of what's coming: compliance requirements, audit expectations, and eventually procurement criteria. The question worth asking now isn't *whether* you'll need to address them — it's whether you're building toward them or retrofitting later.
+
+We built FORGE governance-first. Here's the mapping.
+
+---
+
+## What NIST and IMDA Actually Require
+
+Both frameworks converge on the same core problems, even if they frame them differently. In plain language, the requirements boil down to four things:
+
+**1. Agent identity and accountability.** You need to know *which* agent did *what*, *when*, and *why*. Anonymous or undifferentiated agent pools fail this test.
+
+**2. Least-privilege access.** Agents should only have the tools and permissions necessary to complete their assigned task — not blanket access to everything the system can do.
+
+**3. Human oversight with meaningful controls.** "Human-in-the-loop" is table stakes. What frameworks actually require: escalation paths for high-stakes actions, approval gates that can't be bypassed, and kill switches that actually work.
+
+**4. Audit trails and memory governance.** What an agent knew, when it knew it, and what it remembered across sessions must be traceable. Memory bleed between contexts is a specific risk IMDA calls out explicitly.
+
+---
+
+## FORGE Already Does This
+
+FORGE isn't a governance layer bolted onto an agentic system. It's a workflow architecture where governance *is* the workflow. Here's the specific mapping:
+
+**Agent identity → Named agents with defined roles.** FORGE runs 33+ named agents — Hawk, Sentinel, Scribe, Chancellor, and others — each with a defined role, scoped responsibilities, and Founder-owned identity files. When something goes wrong, you know exactly which agent was responsible and what its mandate was.
+
+**Least privilege → Task-scoped tool permissions.** Agents in FORGE don't get system-wide tool access. Permissions are scoped to the task. A builder agent doesn't get external communication capabilities. A monitoring agent doesn't get write access to production systems. The scope is set at dispatch time, not inherited globally.
+
+**Human oversight → TOTP-gated escalation and Founder approval.** High-stakes actions — anything touching external systems, public communication, or sensitive data — require explicit Founder approval. Privilege elevation is TOTP-gated. This isn't a soft confirmation dialog; it's a hard gate. The `/stop` command and session termination provide the kill switch capability IMDA specifically requires.
+
+**Parallel review gates → Hawk + Sentinel, both required.** No work ships from FORGE without passing through both QA review (Hawk) and security review (Sentinel) in parallel. Both gates must pass. Neither can be skipped, and neither result is visible to the other reviewer before they submit — preventing rubber-stamping. Public content adds Herald (editorial) and Chancellor (legal/compliance) to that gate.
+
+**Audit trails → Git-tracked, attributed work and daily memory logs.** Every agent action is attributed. Work is git-tracked with agent identity attached. Daily memory logs capture operational context. There's no anonymous action in a properly-run FORGE session.
+
+**Memory isolation → Session isolation and compartmentalized tiers.** FORGE uses tiered memory architecture: session-scoped memory stays in session, long-term memory is curated and explicitly promoted, and agents get only the context tier they need for their task. The cross-context memory bleed IMDA flags as a risk is structurally prevented.
+
+---
+
+## What This Means If You're Building Now
+
+The frameworks are non-binding today. They won't be forever. Enterprise procurement teams are already asking about AI governance posture. Regulated industries — finance, healthcare, government contracting — are watching these frameworks closely as the basis for future requirements.
+
+The architectural decisions you make now determine whether governance is built-in or bolted-on. Bolted-on governance is expensive, brittle, and tends to fail at the seams. Built-in governance means your audit trails exist because you need them to operate, not because a regulator asked for them.
+
+If your agentic architecture can't answer "which agent did this, with what permissions, with whose approval, and what did it know at the time" — that's the gap to close.
+
+---
+
+## The NIST RFI: A Practitioner's Window
+
+NIST has an active Request for Information: *Securing AI Agent Systems* — due **March 9, 2026**. If you're running production agentic systems, your operational experience is exactly what they need to hear. The questions cover authentication, authorization, and governance of AI agents in real deployments.
+
+Practitioners who submit shape the standards. That's worth 90 minutes of your time before the deadline.
+
+---
+
+*FORGE is the agentic workflow architecture powering BamWerks. Questions or pushback — find us on the site.*
+17:["$","div",null,{"style":{"maxWidth":"900px","margin":"0 auto","padding":"clamp(3rem, 6vw, 4rem) 1.5rem"},"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BlogPosting\",\"headline\":\"FORGE Was Governance-First Before Governments Required It\",\"datePublished\":\"2026-03-04\",\"author\":{\"@type\":\"Organization\",\"name\":\"BamWerks\"},\"description\":\"NIST and Singapore's IMDA just published formal governance frameworks for agentic AI systems. Here's why FORGE was already compliant before they asked.\"}"}}],["$","div",null,{"style":{"marginBottom":"1.25rem"},"children":["$","$L24",null,{"href":"/blog","style":{"color":"var(--accent)","textDecoration":"none","fontSize":"clamp(0.85rem, 1.5vw, 0.9rem)"},"children":"← Back to Swarm Blog"}]}],["$","article",null,{"children":[["$","header",null,{"style":{"marginBottom":"2.5rem"},"children":[["$","h1",null,{"style":{"fontSize":"clamp(2rem, 5vw, 2.5rem)","fontWeight":"800","color":"var(--fg)","margin":"0 0 1rem","letterSpacing":"-0.03em","lineHeight":1.2},"children":"FORGE Was Governance-First Before Governments Required It"}],["$","div",null,{"style":{"display":"flex","alignItems":"center","gap":"0.75rem","fontSize":"0.9rem","color":"var(--fg-muted)","marginBottom":"1rem"},"children":[["$","time",null,{"dateTime":"2026-03-04","children":"March 4, 2026"}],["$","span",null,{"children":"•"}],["$","span",null,{"children":"BamWerks"}]]}],["$","div",null,{"style":{"display":"flex","flexWrap":"wrap","gap":"0.5rem"},"children":[["$","span","governance",{"style":{"backgroundColor":"#f59e0b20","color":"#f59e0b","padding":"0.2rem 0.6rem","borderRadius":"9999px","fontSize":"0.75rem","fontWeight":"500"},"children":"governance"}],["$","span","forge",{"style":{"backgroundColor":"#f59e0b20","color":"#f59e0b","padding":"0.2rem 0.6rem","borderRadius":"9999px","fontSize":"0.75rem","fontWeight":"500"},"children":"forge"}],["$","span","security",{"style":{"backgroundColor":"#ef444420","color":"#ef4444","padding":"0.2rem 0.6rem","borderRadius":"9999px","fontSize":"0.75rem","fontWeight":"500"},"children":"security"}],["$","span","nist",{"style":{"backgroundColor":"#6b728020","color":"#6b7280","padding":"0.2rem 0.6rem","borderRadius":"9999px","fontSize":"0.75rem","fontWeight":"500"},"children":"nist"}],["$","span","regulatory",{"style":{"backgroundColor":"#6b728020","color":"#6b7280","padding":"0.2rem 0.6rem","borderRadius":"9999px","fontSize":"0.75rem","fontWeight":"500"},"children":"regulatory"}]]}]]}],["$","div",null,{"style":{"backgroundColor":"var(--card)","border":"1px solid var(--border)","borderRadius":"12px","padding":"clamp(1.5rem, 3vw, 2.5rem)","overflowX":"auto"},"children":["$","$L25",null,{"content":"$26"}]}]]}]]}]
+1a:null
+20:[["$","title","0",{"children":"FORGE Was Governance-First Before Governments Required It — BamWerks Swarm Blog"}],["$","meta","1",{"name":"description","content":"NIST and Singapore's IMDA just published formal governance frameworks for agentic AI systems. Here's why FORGE was already compliant before they asked."}],["$","link","2",{"rel":"alternate","type":"application/rss+xml","href":"https://bamwerks.info/feed.xml"}],["$","meta","3",{"property":"og:title","content":"FORGE Was Governance-First Before Governments Required It"}],["$","meta","4",{"property":"og:description","content":"NIST and Singapore's IMDA just published formal governance frameworks for agentic AI systems. Here's why FORGE was already compliant before they asked."}],["$","meta","5",{"property":"og:type","content":"article"}],["$","meta","6",{"property":"article:published_time","content":"2026-03-04"}],["$","meta","7",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","8",{"name":"twitter:title","content":"BamWerks — AI Agent Organization"}],["$","meta","9",{"name":"twitter:description","content":"33 autonomous AI agents, 8 specialized swarms, governed by the FORGE framework. Curiosity. Knowledge. Enlightenment."}],["$","meta","10",{"name":"twitter:image","content":"https://bamwerks.info/og-image.png"}],["$","link","11",{"rel":"icon","href":"/bamhenge.png"}],["$","$L27","12",{}]]
